@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sneakers</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<header class="header">
+  <div class="wrapper header-inner">
+
+    <div class="left">
+      <h1 class="logo">sneakers</h1>
+      <nav class="nav">
+        <a href="#">Collections</a>
+        <a href="#" class="active">Men</a>
+        <a href="#">Women</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+      </nav>
+    </div>
+
+    <div class="icons">
+      <button id="cartBtn" class="cart-btn">
+        <img src="assets/shopping-cart.jpg" alt="Cart">
+      </button>
+      <img src="assets/man.png" class="avatar" alt="Avatar">
+    </div>
+
+  </div>
+
+  <div class="cart" id="cart">
+    <h4>Cart</h4>
+    <hr>
+    <div id="cartContent">Your cart is empty.</div>
+  </div>
+</header>
+
+<main class="wrapper">
+  <section class="product-layout">
+
+    <div class="gallery">
+      <img src="assets/image-product-1.jpg" class="main-img" id="mainImg" alt="Main Product">
+
+      <div class="thumbs">
+        <img src="assets/image-product-1.jpg" class="active" alt="Thumb 1">
+        <img src="assets/image-product-2.jpg" alt="Thumb 2">
+        <img src="assets/image-product-3.jpg" alt="Thumb 3">
+        <img src="assets/image-product-4.jpg" alt="Thumb 4">
+      </div>
+    </div>
+
+    <div class="info">
+      <span class="company">SNEAKER COMPANY</span>
+      <h2>Fall Limited Edition Sneakers</h2>
+      <p class="desc">
+        These low-profile sneakers are your perfect casual wear companion.
+        Featuring a durable rubber outer sole, they'll withstand everything.
+      </p>
+      <div class="lightbox" id="lightbox">
+  <div class="lightbox-content">
+
+    <button class="close" id="closeLightbox">✕</button>
+
+
+    
+    <button class="arrow left" id="prev">‹</button>
+    <img id="lightboxImg" src="assets/image-product-1.jpg" alt="">
+    <button class="arrow right" id="next">›</button>
+
+    <div class="lightbox-thumbs">
+      <img src="assets/image-product-1.jpg" class="active">
+      <img src="assets/image-product-2.jpg">
+      <img src="assets/image-product-3.jpg">
+      <img src="assets/image-product-4.jpg">
+    </div>
+
+  </div>
+</div>
+
+      <div class="price">
+        <div class="current">
+          <strong>$125.00</strong>
+          <span class="discount">50%</span>
+        </div>
+        <del>$250.00</del>
+      </div>
+
+      <div class="actions">
+        <div class="counter">
+          <button id="minus">-</button>
+          <span id="count">1</span>
+          <button id="plus">+</button>
+        </div>
+
+        <button class="add-btn" id="addToCart">🛒 Add to cart</button>
+      </div>
+    </div>
+
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
